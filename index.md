@@ -4,19 +4,24 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at the Information Science and Technology department of The University of Tokyo, under the supervision of [Takeo Igarashi](https://www-ui.is.s.u-tokyo.ac.jp/~takeo/). I study Computer Vision, Human–Computer Interaction, Large Language Models, and Explainable AI.
+I am a Ph.D. candidate in the Department of Creative Informatics, Graduate School of Information Science and Technology (IST), The University of Tokyo (expected March 2027), advised by [Takeo Igarashi](https://www-ui.is.s.u-tokyo.ac.jp/~takeo/). My research sits at the intersection of **Human–Computer Interaction** and **Multimodal AI**, focusing on LLM/VLM-driven interactive design, human-aligned automatic evaluation, and user-simulation agents that model human behavior.
+
+Currently, I am a Student Researcher at **Google** (Jul. 2026 – Feb. 2027, U.S.A. / Tokyo), working on vision-based user-simulation agents for 3D UI testing that model cognitive and physical load. Previously, I was a Research Intern at [CyberAgent AI Lab](https://research.cyberagent.ai/) (2024–2025), working with Naoto Inoue on LLM-based graphic design automation. Before my Ph.D., I received my B.Eng. and M.Eng. degrees from South China University of Technology.
+
+**I am on the job market for 2027 full-time research positions.**
 
 ## Research Interests
 
-- **HCI & Applied AI:** AI-driven interface design for human-vehicle interaction, generative AI for design automation, interactive fabrication systems
-- **Multimodal AI:** Vision-language model applications, AI agents for embodied interaction, multimodal knowledge augmentation
-- **Computer Vision:** 3D scene understanding, medical image analysis, visual representation learning
+- **HCI & AI-Driven Design:** Human–vehicle interface (eHMI) design, generative design automation, interactive fabrication, and 3D UI evaluation
+- **Multimodal AI & Agents:** Vision–language models, user-simulation and embodied AI agents, LLM/VLM post-training (SFT, DPO), and human-aligned automatic evaluation
+- **Computer Vision & 3D:** 3D scene understanding, medical image registration and analysis, and visual representation learning
 
 ## News
 
 <div class="news-list">
 <ul>
-  <li><strong>[July 2026]</strong> 🌉 I join Google (San Francisco office) as a Student Researcher (July – October 2026).</li>
+  <li><strong>[Nov 2026]</strong> 🗼 I continue as a Student Researcher at Google (Tokyo office, November 2026 – February 2027).</li>
+  <li><strong>[July 2026]</strong> 🌉 I joined Google (San Francisco office) as a Student Researcher (July – October 2026).</li>
   <li><strong>[June 2026]</strong> 🎉 Our paper Tap2Stop on pedestrian-activated AV emergency stop has been accepted to UIST 2026.</li>
   <li><strong>[Apr 2026]</strong> 🎉 Our paper on LLM-driven eHMI actions for autonomous vehicles has been accepted to IMWUT.</li>
   <li><strong>[Apr 2026]</strong> 🎉 Three papers accepted to ACL 2026: See2Refine on vision-language feedback for eHMI action design, MED-COREASONER on reducing language disparities in medical reasoning, and a component-grounded multimodal method for Oracle Bone Script interpretation.</li>
@@ -42,5 +47,3 @@ function toggleNews() {
 </div>
 
 {% include_relative _includes/publications.md %}
-
-{% include_relative _includes/services.md %}

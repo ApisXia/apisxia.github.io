@@ -79,24 +79,15 @@
 
 </ol>
 
-<div class="toggle-pubs-wrap">
-  <button type="button" id="toggle-pubs" onclick="togglePublications()">View all {{ total_pubs }} publications &#9662;</button>
-</div>
 <script>
 function setPubFilter(mode) {
   var container = document.querySelector('.publications');
-  var btn = document.getElementById('toggle-pubs');
   var selBtn = document.getElementById('filter-selected');
   var allBtn = document.getElementById('filter-all');
   var expanded = (mode === 'all');
   container.classList.toggle('expanded', expanded);
   selBtn.classList.toggle('active', !expanded);
   allBtn.classList.toggle('active', expanded);
-  btn.innerHTML = expanded ? 'Show selected only &#9652;' : 'View all {{ total_pubs }} publications &#9662;';
-}
-function togglePublications() {
-  var container = document.querySelector('.publications');
-  setPubFilter(container.classList.contains('expanded') ? 'selected' : 'all');
 }
 </script>
 </div>
