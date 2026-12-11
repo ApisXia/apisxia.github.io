@@ -14,18 +14,33 @@ I am a Ph.D. student at the Information Science and Technology department of The
 
 ## News
 
-- **[July 2026]** 🌉 I join Google (San Francisco office) as a Student Researcher (July – October 2026).
-- **[June 2026]** 🎉 Our paper Tap2Stop on pedestrian-activated AV emergency stop has been accepted to UIST 2026.
-- **[Apr 2026]** 🎉 Our paper on LLM-driven eHMI actions for autonomous vehicles has been accepted to IMWUT.
-- **[Apr 2026]** 🎉 Three papers accepted to ACL 2026: See2Refine on vision-language feedback for eHMI action design, MED-COREASONER on reducing language disparities in medical reasoning, and a component-grounded multimodal method for Oracle Bone Script interpretation.
-- **[Jan 2026]** 🎉 Two papers accepted to CHI 2026: VLM Personas for HCI studies and Smart Pole Interaction Unit.
-- **[Dec 2025]** 🎉 Our paper EssayBench on evaluating LLMs in Chinese essay writing has been accepted to AAAI 2026.
-- **[Oct 2025]** 🎉 Our paper TailCue on animal-inspired robotic tail for AV interaction has been accepted to HAI 2025.
-- **[Aug 2025]** 🎉 Our paper on automating eHMI action design with LLMs has been accepted to EMNLP 2025 Findings.
-- **[Aug 2025]** 🎉 Our paper HealthGenie has been accepted to CIKM 2025 Demo Paper Track.
-- **[June 2025]** 🎉 Our paper on document design, in collaboration with [CyberAgent AI Lab](https://research.cyberagent.ai/), has been accepted to ICDAR 2025.
-- **[Feb 2025]** 🎉 Our paper on hand-drawing systems for CAD has been accepted to CHI 2025.
+<div class="news-list">
+<ul>
+  <li><strong>[July 2026]</strong> 🌉 I join Google (San Francisco office) as a Student Researcher (July – October 2026).</li>
+  <li><strong>[June 2026]</strong> 🎉 Our paper Tap2Stop on pedestrian-activated AV emergency stop has been accepted to UIST 2026.</li>
+  <li><strong>[Apr 2026]</strong> 🎉 Our paper on LLM-driven eHMI actions for autonomous vehicles has been accepted to IMWUT.</li>
+  <li><strong>[Apr 2026]</strong> 🎉 Three papers accepted to ACL 2026: See2Refine on vision-language feedback for eHMI action design, MED-COREASONER on reducing language disparities in medical reasoning, and a component-grounded multimodal method for Oracle Bone Script interpretation.</li>
+  <li><strong>[Jan 2026]</strong> 🎉 Two papers accepted to CHI 2026: VLM Personas for HCI studies and Smart Pole Interaction Unit (Honorable Mention Award).</li>
+  <li class="extra-news"><strong>[Dec 2025]</strong> 🎉 Our paper EssayBench on evaluating LLMs in Chinese essay writing has been accepted to AAAI 2026.</li>
+  <li class="extra-news"><strong>[Oct 2025]</strong> 🎉 Our paper TailCue on animal-inspired robotic tail for AV interaction has been accepted to HAI 2025.</li>
+  <li class="extra-news"><strong>[Aug 2025]</strong> 🎉 Our paper on automating eHMI action design with LLMs has been accepted to EMNLP 2025 Findings.</li>
+  <li class="extra-news"><strong>[Aug 2025]</strong> 🎉 Our paper HealthGenie has been accepted to CIKM 2025 Demo Paper Track.</li>
+  <li class="extra-news"><strong>[June 2025]</strong> 🎉 Our paper on document design, in collaboration with <a href="https://research.cyberagent.ai/" target="_blank" rel="noopener">CyberAgent AI Lab</a>, has been accepted to ICDAR 2025.</li>
+  <li class="extra-news"><strong>[Feb 2025]</strong> 🎉 Our paper on hand-drawing systems for CAD has been accepted to CHI 2025.</li>
+</ul>
+<div class="toggle-news-wrap">
+  <button type="button" id="toggle-news" onclick="toggleNews()">View earlier news &#9662;</button>
+</div>
+<script>
+function toggleNews() {
+  var container = document.querySelector('.news-list');
+  var btn = document.getElementById('toggle-news');
+  var expanded = container.classList.toggle('expanded');
+  btn.innerHTML = expanded ? 'Show less &#9652;' : 'View earlier news &#9662;';
+}
+</script>
+</div>
 
 {% include_relative _includes/publications.md %}
 
-<!-- {% include_relative _includes/services.md %} -->
+{% include_relative _includes/services.md %}

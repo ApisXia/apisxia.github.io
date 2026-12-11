@@ -1,28 +1,43 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
+{% assign total_pubs = site.data.publications.main | size %}
+<div class="section-header-row">
+  <h2 id="publications" style="margin: 2px 0px 0px;">Publications</h2>
+  <div class="pub-filter" role="tablist" aria-label="Filter publications">
+    <button type="button" id="filter-selected" class="pub-filter-btn active" onclick="setPubFilter('selected')">Selected</button>
+    <span class="pub-filter-sep">/</span>
+    <button type="button" id="filter-all" class="pub-filter-btn" onclick="setPubFilter('all')">All ({{ total_pubs }})</button>
+  </div>
+</div>
 
 <div class="publications">
 <ol class="bibliography">
 
 {% for link in site.data.publications.main %}
+{% assign title_url = link.paper | default: link.pdf | default: link.arxiv %}
 
-<li{% if forloop.index > 5 %} class="extra-pub"{% endif %}>
+<li{% unless link.selected %} class="extra-pub"{% endunless %}>
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100%;height=40%">
-    {% if link.conference_short %} 
+    {% if link.image %}
+    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title | escape }}">
+    {% if link.conference_short %}
     <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
     {% endif %}
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{{ link.pdf }}">{{ link.title }}</a></div>
+      <div class="title">
+        {% if title_url %}
+        <a href="{{ title_url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+        {% else %}
+        {{ link.title }}
+        {% endif %}
+      </div>
       <div class="author">
         {% assign processed_authors = link.authors %}
         {% for author_pair in site.data.authors %}
           {% assign author_name = author_pair[0] %}
           {% assign author_url = author_pair[1] %}
-          {% assign linked_author = '<a href="' | append: author_url | append: '" target="_blank">' | append: author_name | append: '</a>' %}
+          {% assign linked_author = '<a href="' | append: author_url | append: '" target="_blank" rel="noopener">' | append: author_name | append: '</a>' %}
           {% assign processed_authors = processed_authors | replace: author_name, linked_author %}
         {% endfor %}
         {{ processed_authors }}
@@ -30,22 +45,28 @@
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
     <div class="links">
-      {% if link.pdf %} 
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      {% if link.paper %}
+      <a href="{{ link.paper }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Paper</a>
       {% endif %}
-      {% if link.code %} 
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+      {% if link.arxiv %}
+      <a href="{{ link.arxiv }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">arXiv</a>
       {% endif %}
-      {% if link.page %} 
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
+      {% if link.pdf %}
+      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">PDF</a>
       {% endif %}
-      {% if link.bibtex %} 
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
+      {% if link.code %}
+      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Code</a>
       {% endif %}
-      {% if link.notes %} 
+      {% if link.page %}
+      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Project Page</a>
+      {% endif %}
+      {% if link.bibtex %}
+      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">BibTex</a>
+      {% endif %}
+      {% if link.notes %}
       <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
       {% endif %}
-      {% if link.others %} 
+      {% if link.others %}
       {{ link.others }}
       {% endif %}
     </div>
@@ -58,19 +79,24 @@
 
 </ol>
 
-{% assign total_pubs = site.data.publications.main | size %}
-{% if total_pubs > 5 %}
-{% assign hidden_count = total_pubs | minus: 5 %}
 <div class="toggle-pubs-wrap">
-  <button type="button" id="toggle-pubs" onclick="togglePublications()">View earlier work &#9662;</button>
+  <button type="button" id="toggle-pubs" onclick="togglePublications()">View all {{ total_pubs }} publications &#9662;</button>
 </div>
 <script>
-function togglePublications() {
+function setPubFilter(mode) {
   var container = document.querySelector('.publications');
   var btn = document.getElementById('toggle-pubs');
-  var expanded = container.classList.toggle('expanded');
-  btn.innerHTML = expanded ? 'Show less &#9652;' : 'View earlier work &#9662;';
+  var selBtn = document.getElementById('filter-selected');
+  var allBtn = document.getElementById('filter-all');
+  var expanded = (mode === 'all');
+  container.classList.toggle('expanded', expanded);
+  selBtn.classList.toggle('active', !expanded);
+  allBtn.classList.toggle('active', expanded);
+  btn.innerHTML = expanded ? 'Show selected only &#9652;' : 'View all {{ total_pubs }} publications &#9662;';
+}
+function togglePublications() {
+  var container = document.querySelector('.publications');
+  setPubFilter(container.classList.contains('expanded') ? 'selected' : 'all');
 }
 </script>
-{% endif %}
 </div>

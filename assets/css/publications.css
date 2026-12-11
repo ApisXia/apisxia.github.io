@@ -92,10 +92,36 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications.expanded ol.bibliography li.extra-pub { display: list-item; }
 
-.toggle-pubs-wrap { text-align: center; margin-top: 0.5rem; margin-bottom: 1rem; }
+.section-header-row { display: flex; align-items: baseline; justify-content: space-between; margin: 2px 0px -15px; }
 
-#toggle-pubs { background: none; border: none; padding: 0; color: inherit; font-size: inherit; font-family: inherit; cursor: pointer; border-bottom: 1px solid transparent; }
+.pub-filter { font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.35rem; }
 
-#toggle-pubs:hover { border-bottom-color: currentColor; }
+.pub-filter-sep { opacity: 0.45; }
 
-#toggle-pubs:focus { outline: none; }
+.pub-filter-btn { background: none; border: none; padding: 0; color: inherit; font-size: inherit; font-family: inherit; cursor: pointer; opacity: 0.55; border-bottom: 1.5px solid transparent; transition: opacity 0.15s ease, border-color 0.15s ease; }
+
+.pub-filter-btn:hover { opacity: 0.9; }
+
+.pub-filter-btn.active { opacity: 1; font-weight: 600; border-bottom-color: var(--global-theme-color); }
+
+.pub-filter-btn:focus { outline: none; }
+
+.toggle-pubs-wrap, .toggle-news-wrap { text-align: center; margin-top: 0.5rem; margin-bottom: 1rem; }
+
+.toggle-news-wrap { text-align: left; margin-top: -0.25rem; margin-bottom: 1.25rem; }
+
+#toggle-pubs, #toggle-news { background: none; border: none; padding: 0; color: inherit; font-size: inherit; font-family: inherit; cursor: pointer; border-bottom: 1px solid transparent; }
+
+#toggle-pubs:hover, #toggle-news:hover { border-bottom-color: currentColor; }
+
+#toggle-pubs:focus, #toggle-news:focus { outline: none; }
+
+.news-list li.extra-news { display: none; }
+
+.news-list.expanded li.extra-news { display: list-item; }
+
+.copy-email { cursor: pointer; border-bottom: 1px dashed transparent; transition: border-color 0.15s ease; }
+
+.copy-email:hover { border-bottom-color: currentColor; }
+
+.services-compact { margin-top: 0.25rem; margin-bottom: 1rem; }

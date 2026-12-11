@@ -15,6 +15,21 @@
     {% endif %}
     <meta name="google-site-verification" content="CXbjs0AaqATvjjsMXEKCd-hgVlrskDqHNQFwJgQNiZE" />
 
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ site.title }} | {{ site.affiliation }}" />
+    <meta property="og:description" content="{{ site.description }}" />
+    {% if site.canonical %}
+    <meta property="og:url" content="{{ site.canonical }}" />
+    <meta property="og:image" content="{{ site.canonical }}assets/img/me.png" />
+    {% endif %}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="{{ site.title }} | {{ site.affiliation }}" />
+    <meta name="twitter:description" content="{{ site.description }}" />
+    {% if site.canonical %}
+    <meta name="twitter:image" content="{{ site.canonical }}assets/img/me.png" />
+    {% endif %}
+
     <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
     <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
     <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
@@ -55,38 +70,38 @@
         <br>
         {% endif %}
         {% if site.email %}
-        <email>{{ site.email }}</email>
+        <email id="copy-email" class="copy-email" title="Click to copy email" onclick="copyEmailAddress(this)">{{ site.email }}</email>
         {% endif %}
 
         <br>
         <br>
         <div class="social-icons">
         {% if site.google_scholar %}
-        <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar">
           <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
         </a>  
         {% endif %}
 
         {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}" target="_blank" rel="noopener" aria-label="CV">
           <i class="ai ai-cv" style="font-size:1.3rem;"></i>
         </a>
         {% endif %}
 
         {% if site.github_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}" target="_blank" rel="noopener" aria-label="GitHub">
           <i class="fab fa-github"></i>
         </a>
         {% endif %}
 
         {% if site.linkedin %}
-        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">
           <i class="fab fa-linkedin"></i>
         </a>
         {% endif %}
 
         {% if site.twitter %}
-        <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
+        <a style="margin: 0 0 0 0" href="{{ site.twitter }}" target="_blank" rel="noopener" aria-label="Twitter">
           <i class="fab fa-x-twitter"></i>
         </a>
         {% endif %}
@@ -109,6 +124,19 @@
         
       </footer>
     </div>
+    <script>
+      function copyEmailAddress(el) {
+        var raw = (el.getAttribute('data-orig') || el.textContent).trim();
+        el.setAttribute('data-orig', raw);
+        var email = raw.replace(/\s*\(at\)\s*/i, '@');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function() {
+            el.textContent = 'Copied!';
+            setTimeout(function() { el.textContent = raw; }, 1400);
+          });
+        }
+      }
+    </script>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     {% if site.google_analytics %}
     <script>

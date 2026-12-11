@@ -4,34 +4,40 @@ main:
     authors: Xinyue Gui, <strong>Ding Xia&dagger;</strong>, Yuan Li, Mark Colley, Chia-Ming Chang, Stela Hanbyeol Seo, Manabu Tsukada, Takeo Igarashi (&dagger;Corresponding author)
     conference_short: UIST
     conference: Proceedings of the ACM Symposium on User Interface Software and Technology <strong>(UIST)</strong>, 2026.
-    pdf: https://doi.org/10.1145/3830398.3830497
+    paper: https://doi.org/10.1145/3830398.3830497
+    # arxiv:
     # code:
     # page:
     image: ./assets/img/teasers/tap2stop_teaser.jpg
+    selected: true
 
   - title: "Exploring LLMs for Generating Communicational Actions of External Interfaces on Autonomous Vehicles"
     authors: Xinyue Gui, <strong>Ding Xia</strong>, Mark Colley, Stela Hanbyeol Seo, Chia-Ming Chang, Ehsan Javanmardi, Manabu Tsukada, Takeo Igarashi
     conference_short: IMWUT
     conference: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies <strong>(IMWUT)</strong>, 2026.
-    pdf: https://dl.acm.org/doi/10.1145/3810200
+    paper: https://dl.acm.org/doi/10.1145/3810200
+    # arxiv:
     # code:
     # page:
     image: ./assets/img/teasers/llm_ehmi_actions_teaser.png
+    selected: true
 
   - title: "Specializing Large Models for Oracle Bone Script Interpretation via Component-Grounded Multimodal Knowledge Augmentation"
     authors: Jianing Zhang, Runan Li, Honglin Pang, <strong>Ding Xia</strong>, Zhou Zhu, Qian Zhang, Chuntao Li, Xi Yang
     conference_short: ACL
     conference: Proceedings of the Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2604.06711v1
+    paper: https://aclanthology.org/2026.acl-long.1626/
+    arxiv: https://arxiv.org/pdf/2604.06711v1
     code: https://github.com/6zjn6/OBS-expert
     # page:
     image: ./assets/img/teasers/OBS_teaser.png
 
   - title: "Med-CoReasoner: Reducing Language Disparities in Medical Reasoning via Language-Informed Co-Reasoning"
-    authors: Fan Gao, Sherry T. Tong, Jiwoong Sohn, Jiahao Huang, Junfeng Jiang, <strong>Ding Xia</strong>, Piyalitt Ittichaiwong, Kanyakorn Veerakanjana, Hyunjae Kim, Qingyu Chen, Edison Marrese Taylor, Kazuma Kobayashi, Akkiko Aizawa, Irene Li
+    authors: Fan Gao, Sherry T. Tong, Jiwoong Sohn, Jiahao Huang, Junfeng Jiang, <strong>Ding Xia</strong>, Piyalitt Ittichaiwong, Kanyakorn Veerakanjana, Hyunjae Kim, Qingyu Chen, Edison Marrese Taylor, Kazuma Kobayashi, Akiko Aizawa, Irene Li
     conference_short: ACL
     conference: Proceedings of the Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2601.08267
+    paper: https://aclanthology.org/2026.acl-long.1140/
+    arxiv: https://arxiv.org/pdf/2601.08267
     code: https://github.com/astridesa/Med-CoReasoner
     # page:
     image: ./assets/img/teasers/med_coreasonor_teaser_v2.png
@@ -40,34 +46,41 @@ main:
     authors: <strong>Ding Xia</strong>, Xinyue Gui, Mark Colley, Fan Gao, Zhongyi Zhou, Dongyuan Li, Renhe Jiang, Takeo Igarashi
     conference_short: ACL
     conference: Proceedings of the Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2602.02063
+    paper: https://aclanthology.org/2026.acl-long.1044/
+    arxiv: https://arxiv.org/pdf/2602.02063
     code: https://github.com/ApisXia/see2refine
     # page:
     image: ./assets/img/teasers/see2refine_teaser.png
+    selected: true
 
   - title: "Peeking Ahead of the Field Study: Exploring VLM Personas as Support Tools for Embodied Studies in HCI"
     authors: Xinyue Gui, <strong>Ding Xia</strong>, Mark Colley, Yuan Li, Vishal Chauhan, Anubhav Anubhav, Zhongyi Zhou, Ehsan Javanmardi, Stela Hanbyeol Seo, Chia-Ming Chang, Manabu Tsukada, Takeo Igarashi
     conference_short: CHI
-    conference: Proceedings of The ACM conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2602.16157.pdf
+    conference: Proceedings of the ACM CHI Conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2026.
+    paper: https://doi.org/10.1145/3772318.3790537
+    arxiv: https://arxiv.org/pdf/2602.16157.pdf
     code: https://github.com/ApisXia/PersonaVLM
     page: https://apisxia.github.io/PersonaVLM/
     image: ./assets/img/teasers/vlm_personas_teaser.png
+    selected: true
 
   - title: "Don't Worry, Just Follow Me: Prototyping and In-the-Wild Evaluation of Smart Pole Interaction Unit with Mobility"
     authors: Vishal Chauhan, Anubhav Anubhav, Mark Colley, Chia-Ming Chang, Xinyue Gui, <strong>Ding Xia</strong>, Ehsan Javanmardi, Takeo Igarashi, Kantaro Fujiwara, Manabu Tsukada
     conference_short: CHI
-    conference: Proceedings of The ACM conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2026.
-    # pdf:
+    conference: Proceedings of the ACM CHI Conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2026.
+    paper: https://doi.org/10.1145/3772318.3790882
+    # arxiv:
     # code:
     # page:
     image: ./assets/img/teasers/smart_pole_teaser.png
+    notes: Honorable Mention Award
 
   - title: "EssayBench: Evaluating Large Language Models in Multi-Genre Chinese Essay Writing"
     authors: Fan Gao, Dongyuan Li, <strong>Ding Xia</strong>, Fei Mi, Yasheng Wang, Lifeng Shang, Baojun Wang
     conference_short: AAAI
     conference: Proceedings of the AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2506.02596.pdf
+    paper: https://doi.org/10.1609/aaai.v40i44.41072
+    arxiv: https://arxiv.org/pdf/2506.02596.pdf
     # code:
     # page:
     image: ./assets/img/teasers/essaybench_teaser.png
@@ -76,7 +89,8 @@ main:
     authors: Yuan Li*, Xinyue Gui*, <strong>Ding Xia</strong>, Mark Colley, Takeo Igarashi (*Co-first authors)
     conference_short: HAI
     conference: Proceedings of the 13th International Conference on Human-Agent Interaction <strong>(HAI)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2511.14242.pdf
+    paper: https://doi.org/10.1145/3765766.3765767
+    arxiv: https://arxiv.org/pdf/2511.14242.pdf
     # page:
     image: ./assets/img/teasers/tailcue_teaser.png
 
@@ -84,69 +98,80 @@ main:
     authors: <strong>Ding Xia</strong>, Xinyue Gui, Fan Gao, Dongyuan Li, Mark Colley, Takeo Igarashi
     conference_short: EMNLP
     conference: Findings of Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2505.20711.pdf
+    paper: https://aclanthology.org/2025.findings-emnlp.148/
+    arxiv: https://arxiv.org/pdf/2505.20711.pdf
     code: https://github.com/ApisXia/AutomatingActionDesign
     image: ./assets/img/teasers/ehmi_action_design_teaser.png
+    selected: true
 
   - title: "HealthGenie: Empowering Users with Healthy Dietary Guidance through Knowledge Graph and Large Language Models"
     authors: Fan Gao, Xinjie Zhao, <strong>Ding Xia</strong>, Zhongyi Zhou, Rui Yang, Jinghui Lu, Hang Jiang, Chanjun Park, Irene Li
     conference_short: CIKM
     conference: ACM International Conference on Information and Knowledge Management <strong>(CIKM)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2504.14594
-    # code: 
-    # page: 
+    paper: https://doi.org/10.1145/3746252.3761479
+    arxiv: https://arxiv.org/pdf/2504.14594
+    # code:
+    # page:
     image: ./assets/img/teasers/healthgene_teaser.png
 
   - title: "ColorGPT: Leveraging Large Language Models for Multimodal Color Recommendation"
     authors: <strong>Ding Xia</strong>, Naoto Inoue, Qianru Qiu, and Kotaro Kikuchi
     conference_short: ICDAR
     conference: International Conference on Document Analysis and Recognition <strong>(ICDAR)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2508.08987
-    # code: https://github.com/ApisXia/Draw2Cut
-    # page: https://apisxia.github.io/Draw2Cut/
+    paper: https://doi.org/10.1007/978-3-032-04630-7_10
+    arxiv: https://arxiv.org/pdf/2508.08987
+    # code:
+    # page:
     image: ./assets/img/teasers/colorgpt_teaser.png
+    selected: true
 
   - title: "Draw2Cut: Direct On-Material Annotations for CNC Milling"
     authors: Xinyue Gui*, <strong>Ding Xia*</strong>, Wang Gao, Mustafa Doga Dogan, Maria Larsson, Takeo Igarashi (*Co-first authors)
     conference_short: CHI
-    conference: Proceedings of The ACM conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2501.18951
+    conference: Proceedings of the ACM CHI Conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2025.
+    paper: https://doi.org/10.1145/3706598.3714281
+    arxiv: https://arxiv.org/pdf/2501.18951
     code: https://github.com/ApisXia/Draw2Cut
     page: https://apisxia.github.io/Draw2Cut/
     image: ./assets/img/teasers/draw2cut_teaser.png
+    selected: true
 
   - title: "SpaceEditing: A Latent Space Editing Interface for Integrating Human Knowledge into Deep Neural Networks"
     authors: Jiafu Wei, <strong>Ding Xia</strong>, Haoran Xie, Chia-Ming Chang, Chuntao Li, Xi Yang
     conference_short: IUI
     conference: Proceedings of the 29th International Conference on Intelligent User Interfaces <strong>(IUI)</strong>, 2024.
-    pdf: https://arxiv.org/pdf/2212.04065
-    # code: 
-    # page: 
+    paper: https://doi.org/10.1145/3640543.3645211
+    arxiv: https://arxiv.org/pdf/2212.04065
+    # code:
+    # page:
     image: ./assets/img/teasers/spaceediting_teaser.png
 
-  - title: "PairingNet: A Learning-based Pair-searching and-matching Network for Image Fragments"
+  - title: "PairingNet: A Learning-based Pair-searching and -matching Network for Image Fragments"
     authors: Rixin Zhou, <strong>Ding Xia</strong>, Yi Zhang, Honglin Pang, Xi Yang, Chuntao Li
     conference_short: ECCV
     conference: European Conference on Computer Vision <strong>(ECCV)</strong>, 2024.
-    pdf: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07655.pdf
+    paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07655.pdf
+    arxiv: https://arxiv.org/pdf/2312.08704.pdf
     code: https://github.com/zhourixin/PairingNet
-    # page: 
+    # page:
     image: ./assets/img/teasers/pairingnet_teaser.png
 
   - title: "Data-Driven Multi-modal Partial Medical Image Preregistration by Template Space Patch Mapping"
     authors: <strong>Ding Xia</strong>, Xi Yang, Oliver van Kaick, Taichi Kin, Takeo Igarashi
     conference_short: MICCAI
     conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2022.
-    pdf: assets/paper_pdf/MICCAI2022_Data_driven.pdf 
+    paper: https://doi.org/10.1007/978-3-031-16446-0_25
+    pdf: assets/paper_pdf/MICCAI2022_Data_driven.pdf
     code: https://github.com/ApisXia/PartialMedPreregistration
-    # page: 
+    # page:
     image: ./assets/img/teasers/datadriven_teaser.png
 
   - title: "A Two-Step Surface-Based 3D Deep Learning Pipeline for Segmentation of Intracranial Aneurysms"
     authors: Xi Yang, <strong>Ding Xia</strong>, Taichi Kin, Takeo Igarashi
     conference_short: CVM
     conference: Computational Visual Media <strong>(CVM)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2006.16161.pdf
+    paper: https://doi.org/10.1007/s41095-022-0270-z
+    arxiv: https://arxiv.org/pdf/2006.16161.pdf
     # code:
     image: ./assets/img/teasers/cvm_aneurysm_teaser.png
 
@@ -154,8 +179,10 @@ main:
     authors: Xi Yang, <strong>Ding Xia</strong>, Taichi Kin, Takeo Igarashi
     conference_short: CVPR
     conference: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://openaccess.thecvf.com/content_CVPR_2020/papers/Yang_IntrA_3D_Intracranial_Aneurysm_Dataset_for_Deep_Learning_CVPR_2020_paper.pdf
+    paper: https://openaccess.thecvf.com/content_CVPR_2020/papers/Yang_IntrA_3D_Intracranial_Aneurysm_Dataset_for_Deep_Learning_CVPR_2020_paper.pdf
+    arxiv: https://arxiv.org/pdf/2003.02920.pdf
     code: https://github.com/intra3d2019/IntrA
     # page:
     image: ./assets/img/teasers/intra3d_teaser.jpg
     notes: Oral
+    selected: true
