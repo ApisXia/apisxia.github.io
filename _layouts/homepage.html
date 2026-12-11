@@ -83,7 +83,7 @@
         {% endif %}
 
         {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}" target="_blank" rel="noopener" aria-label="CV">
+        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}?v={{ site.time | date: '%s' }}" target="_blank" rel="noopener" aria-label="CV">
           <i class="ai ai-cv" style="font-size:1.3rem;"></i>
         </a>
         {% endif %}
