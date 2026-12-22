@@ -20,6 +20,7 @@ Currently, I am a Student Researcher at **Google** (Jul. 2026 – Feb. 2027, U.S
 
 <div class="news-list">
 <ul>
+  <li><strong>[Dec 2026]</strong> 🎉 Two papers accepted to CHI 2027: user perspectives on guarantees for AI legal advice, and how pedestrians decide when a crowd, an eHMI and the vehicle give conflicting signals.</li>
   <li><strong>[Nov 2026]</strong> 🗼 I continue as a Student Researcher at Google (Tokyo office, November 2026 – February 2027).</li>
   <li><strong>[July 2026]</strong> 🌉 I joined Google (San Francisco office) as a Student Researcher (July – October 2026).</li>
   <li><strong>[June 2026]</strong> 🎉 Our paper Tap2Stop on pedestrian-activated AV emergency stop has been accepted to UIST 2026.</li>

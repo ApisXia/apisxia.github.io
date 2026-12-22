@@ -18,7 +18,9 @@
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     {% if link.image %}
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title | escape }}">
+    <a class="teaser-link" href="{{ link.image }}" onclick="return showTeaser(this)" aria-label="Enlarge figure: {{ link.title | escape }}">
+      <img src="{{ link.thumb | default: link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title | escape }}">
+    </a>
     {% if link.conference_short %}
     <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
@@ -79,7 +81,19 @@
 
 </ol>
 
+<dialog id="teaser-view" aria-label="Enlarged figure" onclick="this.close()"><img alt=""></dialog>
+
 <script>
+// Thumbnails may be cropped; a click shows the whole figure.
+function showTeaser(link) {
+  var view = document.getElementById('teaser-view');
+  if (!view.showModal) return true;
+  var img = view.querySelector('img');
+  img.src = link.href;
+  img.alt = link.querySelector('img').alt;
+  view.showModal();
+  return false;
+}
 function setPubFilter(mode) {
   var container = document.querySelector('.publications');
   var selBtn = document.getElementById('filter-selected');
