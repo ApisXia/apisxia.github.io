@@ -7,7 +7,7 @@ main:
     # paper:
     # arxiv:
     # code:
-    # page:
+    page: https://ding-xia.github.io/micro-guarantee/
     image: ./assets/img/teasers/guarantee_teaser.png
     thumb: ./assets/img/teasers/guarantee_teaser_thumb.png
     selected: true
